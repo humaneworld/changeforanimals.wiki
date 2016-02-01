@@ -4,19 +4,21 @@
 Ruby is needed to run the site locally
 Mac OSX has Ruby installed by default.
 
-Dependencies are managed with Ruby Gems.
-
-Once you have Ruby installed. The project dependencies can be installed by running:
+To install:
 ```shell
+$ git clone git@github.com:hsus/changing-lives.git
+$ gem install bundler
 $ bundle install
 ```
 
-To run the site locally run:
-`rake develop`
+You may need to run the above with `sudo` or update your machine permissions if it fails.
+
+Once you have Ruby installed. The project dependencies can be installed by running:
+```shell
+$ rake develop
+```
 
 The site will be running at http://www.localhost:4000 once it's running.
-
-
 
 ## CSS
 The main CSS file is located at `assets/css/hsus.css`. This project uses (Sass)[http://sass-lang.com/] as a preprocessor for CSS. This dependency is installed when you install the assets.
