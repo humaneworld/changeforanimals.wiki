@@ -2,7 +2,7 @@
 
 Campaign pages exist as a collection. They are located in `_campaigns/`. The data for each campaign is managed by it's own file in the folder. Additional campaigns would be added to this folder.
 
-The campaign is comprised of the following fields:
+Please note: The `#LAYOUT DATA` impacts the design. The next campaign link is determined by the order. The order of the program tiles on the home page are determined by the `order` field. The campaign is has the following fields:
 ```yaml
 # LAYOUT DATA
 layout: campaign
