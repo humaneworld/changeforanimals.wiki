@@ -4,11 +4,13 @@ Campaign pages exist as a collection. They are located in `_campaigns/`. The dat
 
 The campaign is comprised of the following fields:
 ```yaml
+# LAYOUT DATA
 layout: campaign
 body-class: campaign
 active: TRUE
 campaign-layout: three-up
 order: 5
+# END LAYOUT DATA
 
 financial_tagline:
   amount: $5.8 MILLION
