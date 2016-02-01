@@ -7,7 +7,17 @@ The frontmatter for the homepage has fields for the following:
 - events
 - book
 
-All other data is part of shared resources or campaigns.
+All other data is part of shared resources or campaigns. If you wanted to edit the event section, you would edit the following fields at the top of the page:
+
+```yaml
+event:
+    header: Event Header
+    body: |
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eius adipisci, sed libero. Iste asperiores suscipit,
+      consequatur debitis animi impedit numquam facilis iusto porro labore dolorem, maxime magni incidunt. Delectus, est!
+    url:
+    link-text: Attend an Event
+```
 
 ## Letters
 The Presidents letter and the intro are both inside `index.html`. 
