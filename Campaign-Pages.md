@@ -2,7 +2,9 @@
 
 Campaign pages exist as a collection. They are located in `_campaigns/`. The data for each campaign is managed by it's own file in the folder. Additional campaigns would be added to this folder.
 
-# Fields available
+Since campaigns are a collection the data for each campaign is shared across the site. If you update the title here, it will be updated on the campaign tiles. If you add a new celebrity to the campaign data, it is also add here.
+
+## Fields available
 Please note: The fields between `#LAYOUT DATA` impacts the design. The next campaign link is determined by the order. The order of the program tiles on the home page are determined by the `order` field. The campaign is has the following fields:
 ```yaml
 # LAYOUT DATA
