@@ -1,11 +1,21 @@
-# Assests
+# Assets
 
-## Requirements
+## Requirements and Installation
 Ruby is needed to run the site locally
-Dependencies for the project can be installed by running:
+Mac OSX has Ruby installed by default.
+
+Dependencies are managed with Ruby Gems.
+
+Once you have Ruby installed. The project dependencies can be installed by running:
 ```shell
 $ bundle install
 ```
+
+To run the site locally run:
+`rake develop`
+
+The site will be running at http://www.localhost:4000 once it's running.
+
 
 
 ## CSS
