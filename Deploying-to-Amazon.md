@@ -1,5 +1,5 @@
 # Deploying to Amazon
 
-This project uses (Travis CI)[https://travis-ci.org/hsus/changing-lives] to manage building the site and deploying to Amazon S3.
+This project uses [Travis CI](https://travis-ci.org/hsus/changing-lives) to manage building the site and deploying to Amazon S3.
 
-Any merges or pull requests into the Master or Live branches will trigger a build and deployment to Amazon S3. Commits to Master will be pushed to the (staging bucket)[staging.changinglives.humanesociety.org.s3-website-us-east-1.amazonaws.com]. Commits to Live will be pushed to the (production bucket)[http://changinglives.humanesociety.org.s3-website-us-east-1.amazonaws.com/] site. Content changes should be merged into or made on the Master branch.
+Any merges or pull requests into the Master or Live branches will trigger a build and deployment to Amazon S3. Commits to Master will be pushed to the [staging bucket](staging.changinglives.humanesociety.org.s3-website-us-east-1.amazonaws.com). Commits to Live will be pushed to the [production bucket](http://changinglives.humanesociety.org.s3-website-us-east-1.amazonaws.com/) site. Content changes should be merged into or made on the Master branch.
