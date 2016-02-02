@@ -13,7 +13,7 @@ $ bundle install
 
 You may need to run the above with `sudo` or update your machine permissions if it fails.
 
-Once you have Ruby installed. The project dependencies can be installed by running:
+Once you have Ruby installed, you can run the site locally by running:
 ```shell
 $ rake develop
 ```
