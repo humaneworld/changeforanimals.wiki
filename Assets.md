@@ -1,10 +1,19 @@
 # Assets
 
 ## Requirements and Installation
-Ruby is needed to run the site locally
-Mac OSX has Ruby installed by default.
+Ruby is needed to run the site locally Mac OSX has Ruby installed by default, but we recommend having a Ruby version manager so that you don't have to tinker with system permissions. We recommend using RVM. 
 
-To install:
+The project is building with ruby 2.2.4.
+
+To install RVM and this version of Ruby use:
+```shell
+$ \curl -sSL https://get.rvm.io | bash -s stable
+$ rvm install 2.2.4 && rvm use 2.2.4 --default
+```
+
+The `--default` flag sets this version of Ruby as the default so you don't have to keep switching.
+
+To install the project:
 ```shell
 $ git clone git@github.com:hsus/changing-lives.git
 $ gem install bundler
@@ -30,5 +39,4 @@ The main JS file is `assets/js/hsus.js`. There is local `assets/js/jquery.min.js
 
 ## Images
 Images are located in the `assets/images` directory. They are organized by the type of content the image is related. For example, a photo of a celebrity is located at `assets/images/celebs/<file name>.<extension>`.
-
 
